@@ -26,3 +26,5 @@ University of Torino, Lungo Dora Siena 100A, 10153 Torino, Italy<br>
 - [IDEAS/RePEc](https://ideas.repec.org/e/pqu42.html)
 - [GitHub](https://github.com/fquatraro-unito)
 - [Previous Google Sites profile](https://sites.google.com/site/francescoquatraro)
+
+<a class="si-badge" href="https://scholarlyindex.com/scholar/SI-d70712348772e65c" target="_blank" rel="noopener"><img src="https://scholarlyindex.com/badge/SI-d70712348772e65c.svg" alt="ScholarlyIndex 2026 — Francesco Quatraro" loading="lazy"></a>

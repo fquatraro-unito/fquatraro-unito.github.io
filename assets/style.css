@@ -127,6 +127,9 @@ em{font-style:italic}
 .socials{display:flex;flex-wrap:wrap;gap:10px}
 .socials a{padding:8px 16px;border:1px solid var(--line-strong);border-radius:999px;background:var(--surface);font-size:13px;font-weight:500;text-decoration:none;transition:border-color .2s,background .2s,color .2s}
 .socials a:hover{border-color:var(--green);background:var(--green);color:#fff}
+.si-badge{display:inline-block;margin-top:18px;line-height:0}
+.si-badge img{display:block;max-width:100%;height:auto}
+.si-badge:hover{opacity:.85}
 
 /* ---------- Footer ---------- */
 .site-footer{margin-top:40px;background:var(--green);color:#cbd8d0;font-size:14px}
